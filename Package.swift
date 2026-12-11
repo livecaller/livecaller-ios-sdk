@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "LivecallerSDK",
-            url: "https://github.com/livecaller/livecaller-ios-sdk/releases/download/1.0.0/LivecallerSDK.xcframework.zip",
-            checksum: "0af9746df21645946c836d621a8a7c0104f7a0ae85e7981ddac2347863afd5bc"
+            url: "https://github.com/livecaller/livecaller-ios-sdk/releases/download/1.0.1/LivecallerSDK.xcframework.zip",
+            checksum: "7ed0945bfb58c4116a6754ecc532c41ea7c6b16a88dcc138e9915568c8887c61"
         ),
     ]
 )
